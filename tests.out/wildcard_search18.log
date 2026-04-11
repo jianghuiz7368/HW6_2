@@ -1,0 +1,13 @@
+==41717== Memcheck, a memory error detector
+==41717== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==41717== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==41717== Command: ./bin/hw6 -s *ster -r MANCHESTER -w tests.in/wildcard_search18.in.txt tests.out/wildcard_search18.out.txt
+==41717== 
+==41717== 
+==41717== HEAP SUMMARY:
+==41717==     in use at exit: 0 bytes in 0 blocks
+==41717==   total heap usage: 4 allocs, 4 frees, 9,136 bytes allocated
+==41717== 
+==41717== All heap blocks were freed -- no leaks are possible
+==41717== 
+==41717== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

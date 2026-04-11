@@ -1,0 +1,13 @@
+==41806== Memcheck, a memory error detector
+==41806== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==41806== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==41806== Command: ./bin/hw6 -s *with -w -r WITH tests.in/wildcard_search23.in.txt tests.out/wildcard_search23.out.txt
+==41806== 
+==41806== 
+==41806== HEAP SUMMARY:
+==41806==     in use at exit: 0 bytes in 0 blocks
+==41806==   total heap usage: 4 allocs, 4 frees, 9,136 bytes allocated
+==41806== 
+==41806== All heap blocks were freed -- no leaks are possible
+==41806== 
+==41806== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

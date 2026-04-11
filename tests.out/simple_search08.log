@@ -1,0 +1,13 @@
+==41410== Memcheck, a memory error detector
+==41410== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==41410== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==41410== Command: ./bin/hw6 -r During -s In tests.in/simple_search08.in.txt tests.out/simple_search08.out.txt
+==41410== 
+==41410== 
+==41410== HEAP SUMMARY:
+==41410==     in use at exit: 0 bytes in 0 blocks
+==41410==   total heap usage: 4 allocs, 4 frees, 9,136 bytes allocated
+==41410== 
+==41410== All heap blocks were freed -- no leaks are possible
+==41410== 
+==41410== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
